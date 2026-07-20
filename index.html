@@ -1,0 +1,177 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Research Reports — Fiscal Forum</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+<nav class="topnav">
+  <div class="topnav-inner">
+    <div class="brand"><div class="brand-mark">FF</div>Fiscal Forum</div>
+    <div class="navlinks">
+      <span>Markets</span>
+      <span class="active">Research</span>
+      <span>Tools</span>
+      <span>Learn</span>
+    </div>
+    <button class="btn" style="padding:9px 18px;font-size:13px;">Sign in</button>
+  </div>
+</nav>
+
+<!-- ============ SECTION 1: HERO ============ -->
+<section class="hero">
+  <div class="wrap hero-grid">
+    <div>
+      <h1>Institutional-grade<br>research, <em>made readable.</em></h1>
+      <p class="sub">Understand the market before you invest your money.</p>
+    </div>
+
+    <div class="report-mock-stage">
+      <div class="report-mock" onclick="openPreview(reportsData[0])">
+        <div class="report-cover-img has-photo">
+          <img class="cover-photo" src="research-report-cover.png" alt="Fiscal Forum Research Report cover — Actionable Insights. Future Ready.">
+          <div class="cover-badge">FEATURED</div>
+        </div>
+        <div class="report-mock-footer">
+          <div class="mock-meta"><span>44 Pages</span><span>12 min read</span><span>May 2025</span></div>
+          <div class="mock-tags">
+            <span class="tag">Business Overview</span>
+            <span class="tag">Financial Highlights</span>
+            <span class="tag">Valuation</span>
+          </div>
+          <div class="mock-rating">★★★★★ 4.9</div>
+          <div class="mock-btns">
+            <button onclick="event.stopPropagation(); openPreview(reportsData[0])">Preview report</button>
+            <button class="primary" onclick="event.stopPropagation(); openPreview(reportsData[0])">Buy report</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 3: PRE-MARKET & WEEKLY REPORT SHOWCASE ============ -->
+<section class="section report-showcase-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2 class="showcase-heading">Only research you need before investing ...</h2>
+      </div>
+    </div>
+    <div class="showcase-grid">
+      <div class="showcase-col showcase-col-tall">
+        <div class="showcase-top">
+          <div class="showcase-copy">
+            <span class="section-num">Daily · Before the bell</span>
+            <h2>Pre-Market Report</h2>
+            <p>Your early edge in the market. Global cues, key indicators and stocks in focus — delivered before the opening bell so you're never reacting, always ready.</p>
+            <button class="btn btn-primary" onclick="openPreview(reportsData[0])">Preview report</button>
+          </div>
+          <div class="showcase-img-stage">
+            <img class="showcase-img" src="pre-market-report-cover.png" alt="Fiscal Forum Pre-Market Report cover — your early edge in the market.">
+          </div>
+        </div>
+
+        <div class="whats-inside">
+          <h3>What's inside our pre-market report?</h3>
+          <ul class="inside-list">
+            <li><img src="stocks.png" alt="Stocks to Watch icon"><span>Stocks to Watch</span></li>
+            <li><img src="market-summary.png" alt="Market Summary icon"><span>Market Summary</span></li>
+            <li><img src="current-ipo.png" alt="Current IPO icon"><span>Current IPO</span></li>
+            <li><img src="indian-market-snapshot.png" alt="Indian Market Snapshot icon"><span>Indian Market Snapshot</span></li>
+            <li><img src="sectoral-overview.png" alt="Sectoral Overview icon"><span>Sectoral Overview</span></li>
+            <li><img src="global-market-sentiment.png" alt="Global Market Sentiment icon"><span>Global Market Sentiment</span></li>
+          </ul>
+        </div>
+      </div>
+      <div class="showcase-col">
+        <div class="showcase-top">
+          <div class="showcase-copy">
+            <span class="section-num">Weekly · Every Monday</span>
+            <h2>Weekly Report</h2>
+            <p>Your weekly compass for smarter decisions. Market summary, top movers, sector insights and the week's economic calendar, all in one read.</p>
+            <button class="btn btn-primary" onclick="openPreview(reportsData[1])">Preview report</button>
+          </div>
+          <div class="showcase-img-stage">
+            <img class="showcase-img" src="weekly-report-cover.png" alt="Fiscal Forum Weekly Report cover — your weekly compass for smarter decisions.">
+          </div>
+        </div>
+
+        <div class="whats-inside">
+          <h3>What's inside our Weekly report?</h3>
+          <ul class="inside-list">
+            <li><img src="weekly-market-snapshot.png" alt="Weekly Market Snapshot icon"><span>Weekly Market Snapshot</span></li>
+            <li><img src="global-market-performance.png" alt="Global Market Performance icon"><span>Global Market Performance</span></li>
+            <li><img src="commodities.png" alt="Commodities icon"><span>Commodities</span></li>
+            <li><img src="top-news-of-week.png" alt="Top News of the Week icon"><span>Top News of the Week</span></li>
+            <li><img src="fii-dii-activity.png" alt="FIIs and DIIs Activity icon"><span>FIIs and DIIs Activity</span></li>
+            <li><img src="upcoming-events.png" alt="Upcoming Events icon"><span>Upcoming Events</span></li>
+            <li><img src="stocks-in-focus.png" alt="Stocks in Focus icon"><span>Stocks in Focus</span></li>
+          </ul>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 4: REPORT TYPES ============ -->
+<section class="section report-types-section" id="heatmap">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>Reports which redefine your future money ...</h2>
+        <img src="reports-table-preview.png" alt="Reports table preview" class="reports-table-preview-img">
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ============ SECTION 5: MARKET METRICS MATRIX ============ -->
+<section class="section market-metrics-section">
+  <div class="wrap">
+    <div class="section-head">
+      <div>
+        <h2>All market metrics at one place</h2>
+      </div>
+    </div>
+    <div class="metrics-grid">
+      <div class="metrics-item"><img src="advances-declines.png" alt="Advances and Declines — Market Breadth Overview"></div>
+      <div class="metrics-item"><img src="large-deals.png" alt="Large Deals — significant share transactions"></div>
+      <div class="metrics-item"><img src="most-active-equities-value.png" alt="Most Active Equities by Value"></div>
+      <div class="metrics-item"><img src="most-active-equities-volume.png" alt="Most Active Equities by Volume"></div>
+      <div class="metrics-item"><img src="price-band-hitters.png" alt="Price Band Hitters — upper and lower circuit stocks"></div>
+      <div class="metrics-item"><img src="top-25-volume-gainers.png" alt="Top 25 Volume Gainers"></div>
+      <div class="metrics-item"><img src="top-20-gainers-losers.png" alt="Top 20 Gainers and Losers"></div>
+      <div class="metrics-item"><img src="nifty-index-performance.png" alt="Nifty Index Performance"></div>
+      <div class="metrics-item"><img src="nifty-sector-performance.png" alt="Nifty Sector Performance"></div>
+    </div>
+  </div>
+</section>
+
+<footer class="wrap">© 2026 Fiscal Forum Research. Not investment advice — for educational purposes.</footer>
+
+<!-- ============ PREVIEW MODAL ============ -->
+<div class="modal-overlay" id="modalOverlay">
+  <div class="book-modal">
+    <div class="book-topbar">
+      <h4 id="modalTitle">Report Preview</h4>
+      <div style="display:flex;align-items:center;gap:16px;">
+        <span class="reading-time mono" id="modalReadTime">~4 min preview</span>
+        <button class="close-x" onclick="closePreview()">✕</button>
+      </div>
+    </div>
+    <div class="book-body">
+      <div class="page-rail" id="pageRail"></div>
+      <div class="page-stage" id="pageStage"></div>
+    </div>
+  </div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
